@@ -4,25 +4,36 @@
 
 Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem compra, desenho o fluxo e levo para o sistema, usando IA no dia a dia do desenvolvimento.
 
+### 📊 Em números (set → dez/2026)
+
+| Pull Requests em produção | Linhas adicionadas | Commits | Áreas atendidas |
+|---|---|---|---|
+| **126** | **+121 mil** | **~400** | Compras, BI, Amostras, Catálogo, Comercial, Assistência de Fábrica |
+
 ### 🛒 Processos de Compras
 
 - **Descrição e desenho de processos:** mapeio o fluxo como ele acontece hoje, encontro gargalos e retrabalho e documento o processo novo com as regras e os responsáveis de cada etapa
+- **Painel de Solicitações:** as filas do Compras (cadastro, compra fora, ajuste de margem, assistências) reunidas numa tela só
+- **Pedidos e previsões:** O.C via Excel, previsão de entregas e de chegada de encomendas, com aviso ao vendedor quando a produção muda
+- **Fornecedores:** tabela de preços importada de Excel e PDF, simulação de preço no ERP e conta corrente com previsão de pagamento
 - **Amostras:** controle da solicitação até o recebimento, com regras de aprovação, estoque e bloqueio por loja
-- **SAC e pós-venda:** tratamento de ocorrências com fornecedores, devoluções e retorno ao cliente
-- **Auditoria:** confiro os dados do ERP contra o que acontece na operação (saldos, reservas, pedidos e cadastros) para achar divergências e corrigir a causa
+- **SAC, pós-venda e assistência de fábrica:** abertura a partir do pedido, e-mail padrão por marca e acompanhamento até o retorno ao cliente
+- **Auditoria e contagem de estoque:** confiro os dados do ERP contra o que acontece na operação (saldos, reservas, pedidos e cadastros) para achar divergências e corrigir a causa
 
 ### 💻 Tecnologia a serviço do processo
 
 - **Do processo à tela:** transformo a regra de negócio em funcionalidade no portal da empresa, do banco de dados à interface
 - **Lógica de programação:** escrevo regras de cálculo, validações e fluxos de aprovação que antes dependiam de planilha e conferência manual
 - **Dados e SQL:** consulto e cruzo tabelas do ERP (DB2/CISS) e do data warehouse (PostgreSQL) para saber de onde vem cada número
-- **BI de Compras:** painéis de estoque mínimo, sugestão de compra e análise de produtos que batem com o ERP, para decidir com número confiável
-- **Qualidade:** cada entrega vai com teste automatizado, revisão por pull request e validação com quem usa a tela
+- **BI de Compras:** painéis de estoque mínimo, estoque por loja, O.C por marca x comprador e análise de histórico por item, que batem com o ERP
+- **Qualidade:** cada entrega vai com teste automatizado, revisão por pull request, CI verde e validação com quem usa a tela
+- **Documentação e treinamento:** cada tela tem ajuda própria (ícone ℹ️) e vídeo de apresentação para quem vai usar
 
 ### 🤖 IA no dia a dia
 
 - Uso o **Claude Code** como parceiro de desenvolvimento: investigar a causa de um problema nos dados, escrever e revisar código, criar testes e documentar a entrega
-- Crio **fluxos e automações com IA** para tarefas repetitivas do time, como registro de tarefas, documentação de telas e consultas padronizadas ao banco
+- Montei o **[EcoSistema](https://github.com/xandeko132/EcoSistema-equipe)**, uma equipe de agentes de IA com funções próprias: um supervisor que conduz a entrega (branch → host → commit → teste), um analista de segurança que revisa toda mudança, um economizador de tokens, um secretário que fecha o dia e gera relatórios, e um treinador que grava os vídeos e documenta as telas — e que aprendem com cada correção
+- Organizo tudo num **segundo cérebro no Obsidian**, atualizado sozinho com os PRs, o diário e as ideias de automação do time
 - O meu diferencial é juntar as duas pontas: conheço o processo de compras por dentro e sei levar esse conhecimento para o sistema
 
 ### 🧰 Ferramentas
@@ -35,15 +46,18 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 ![IBM DB2](https://img.shields.io/badge/DB2%20(ERP%20CISS)-052FAD?style=flat&logo=ibm&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)
 
 ### 📌 Entregas recentes
 
-- **Aprovação de cadastro por produto** _(em revisão)_: cada produto da solicitação é aprovado ou reprovado sozinho, com o código do ERP e a descrição do produto vinculado, e fica registrado quem decidiu e quando
-- **Solicitação de cadastro de produto** _(em revisão)_: um produto por solicitação, só com marca já cadastrada no ERP e referência padronizada, para o cadastro chegar certo em Compras
-- **Filtros do catálogo com várias escolhas** _(em revisão)_: dá para comparar grupos, seções e classes parecidos na mesma busca, sem refazer o filtro a cada vez
-- **Carrinho de amostras persistente:** a solicitação de amostras deixou de gerar rascunhos vazios, e o carrinho fica salvo até ser finalizado
-- **Aprovação de cadastro de produto:** o motivo aparece completo para quem decide, e a decisão fica registrada (quem aprovou ou reprovou e por quê)
-- **Estoque mínimo:** o estoque disponível passou a bater com o ERP, descontando reservas e locais que não são de venda
-- **Análise de tintas:** os colorantes entraram na mesma análise das tintas, na unidade em que são comprados
+- **Conta corrente com previsão de pagamento** _(em revisão)_: o fornecedor e o Compras enxergam quando cada débito deve ser pago
+- **O.C via Excel** _(em revisão)_: a ordem de compra sai da planilha com PDF, valor, arredondamento e previsão por item
+- **Painel de Solicitações:** as filas do Compras numa tela só, com compra fora (terceiros) em aba própria
+- **Previsão de chegada de encomendas:** produção por item, busca pelo pedido de venda e aviso ao vendedor
+- **Assistências de fábrica:** abertura a partir do pedido, canal e e-mails configurados por marca
+- **Contagem de estoque:** acesso por cargo, aviso de divergência e histórico do envio
+- **Ajuste de margem do pedido:** desconto por item, preços negociados e bloqueio de pedido já pago
+- **Estoque de amostras:** mostruário e terceiros do ERP na mesma tela, com o estoque dos novos CDs
 
 > Os projetos da empresa ficam em repositórios privados.
