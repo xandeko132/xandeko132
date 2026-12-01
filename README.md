@@ -4,11 +4,10 @@
 
 Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem compra, desenho o fluxo e levo para o sistema, usando IA no dia a dia do desenvolvimento.
 
-### 📊 Em números (set → dez/2026)
+### 📊 Em números
 
-| Pull Requests em produção | Linhas adicionadas | Commits | Áreas atendidas |
-|---|---|---|---|
-| **126** | **+121 mil** | **~400** | Compras, BI, Amostras, Catálogo, Comercial, Assistência de Fábrica |
+<!-- numeros:inicio -->
+<!-- numeros:fim -->
 
 ### 🛒 Processos de Compras
 
