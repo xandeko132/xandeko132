@@ -49,15 +49,16 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)
 
-### 📌 Entregas recentes
+### 🏆 Principais entregas
 
-- **Conta corrente com previsão de pagamento** _(em revisão)_: o fornecedor e o Compras enxergam quando cada débito deve ser pago
-- **O.C via Excel** _(em revisão)_: a ordem de compra sai da planilha com PDF, valor, arredondamento e previsão por item
-- **Painel de Solicitações:** as filas do Compras numa tela só, com compra fora (terceiros) em aba própria
-- **Previsão de chegada de encomendas:** produção por item, busca pelo pedido de venda e aviso ao vendedor
-- **Assistências de fábrica:** abertura a partir do pedido, canal e e-mails configurados por marca
-- **Contagem de estoque:** acesso por cargo, aviso de divergência e histórico do envio
-- **Ajuste de margem do pedido:** desconto por item, preços negociados e bloqueio de pedido já pago
-- **Estoque de amostras:** mostruário e terceiros do ERP na mesma tela, com o estoque dos novos CDs
+- **Tabela de Fornecedores:** importa a tabela de preços do fornecedor em Excel ou PDF, compara entre filiais e simula o preço no ERP antes de cadastrar
+- **Conta Corrente de Fornecedores:** junta débitos e pagamentos de cada fornecedor e mostra a previsão de pagamento
+- **O.C via Excel:** a ordem de compra sai da planilha direto no ERP, sem digitar item por item
+- **Painel de Solicitações:** as filas do Compras numa tela só (cadastro, compra fora, ajuste de margem, assistências)
+- **Previsão de Entregas e de Chegada:** O.C abertas e NFs a caminho na mesma tela, com produção por item e aviso ao vendedor
+- **Cadastro de Produto com aprovação:** a solicitação chega padronizada e cada produto é aprovado sozinho, ficando registrado quem decidiu
+- **Assistência de Fábrica:** abre a partir do pedido, segue num quadro kanban e usa e-mail padrão por marca
+- **Auditoria e Contagem de Estoque:** colorantes, amostras e lojas conferidos contra o ERP, com aviso de divergência
+- **BI de Compras:** estoque mínimo, estoque por loja e O.C por marca x comprador, com os números batendo com o ERP
 
 > Os projetos da empresa ficam em repositórios privados.
