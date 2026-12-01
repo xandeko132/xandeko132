@@ -7,6 +7,20 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 ### 📊 Em números
 
 <!-- numeros:inicio -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Pull%20Requests%20em%20produ%C3%A7%C3%A3o-126-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Pull Requests em produção: 126">
+  <img src="https://img.shields.io/badge/Linhas%20de%20c%C3%B3digo-%2B121%20mil-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Linhas de código: +121 mil">
+  <img src="https://img.shields.io/badge/Commits-401-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Commits: 401">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/%C3%A1rea-Compras-30363d?style=flat-square" alt="área: Compras">
+  <img src="https://img.shields.io/badge/%C3%A1rea-BI-30363d?style=flat-square" alt="área: BI">
+  <img src="https://img.shields.io/badge/%C3%A1rea-Amostras-30363d?style=flat-square" alt="área: Amostras">
+  <img src="https://img.shields.io/badge/%C3%A1rea-Cat%C3%A1logo-30363d?style=flat-square" alt="área: Catálogo">
+  <img src="https://img.shields.io/badge/%C3%A1rea-Comercial-30363d?style=flat-square" alt="área: Comercial">
+  <img src="https://img.shields.io/badge/%C3%A1rea-Assist%C3%AAncia%20de%20F%C3%A1brica-30363d?style=flat-square" alt="área: Assistência de Fábrica">
+</p>
+<p align="center"><sub>De set/2026 até hoje · atualizado em dez/2026, sozinho, todo começo de mês</sub></p>
 <!-- numeros:fim -->
 
 ### 🛒 Processos de Compras
