@@ -78,4 +78,4 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 
 ### 🗂️ Portfólio
 
-<a href="https://xandeko132.github.io"><img src="./capa.svg" width="420" alt="Portfólio de Alexandre Fernandes. Clique para abrir"></a>
+<a href="https://xandeko132.github.io"><img src="./portfolio.svg" width="420" alt="Portfólio de Alexandre Fernandes. Clique para abrir"></a>
