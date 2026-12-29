@@ -1,3 +1,5 @@
+<a href="https://xandeko132.github.io"><img src="./capa.svg" width="100%" alt="Alexandre Fernandes: Processos de Compras + desenvolvimento com IA. Clique para abrir o portfólio"></a>
+
 ## Olá, eu sou o Alexandre 👋
 
 **Coordenador de Processos de Compras** no [Grupo Elevato](https://github.com/grupo-elevato) — e também desenvolvo as telas do portal interno voltadas para Compras.
@@ -45,7 +47,7 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 ### 🤖 IA no dia a dia
 
 - Uso o **Claude Code** como parceiro de desenvolvimento: investigar a causa de um problema nos dados, escrever e revisar código, criar testes e documentar a entrega
-- Montei o **[EcoSistema](https://github.com/xandeko132/EcoSistema-equipe)**, uma equipe de agentes de IA com funções próprias: um supervisor que conduz a entrega (branch → host → commit → teste), um analista de segurança que revisa toda mudança, um economizador de tokens, um secretário que fecha o dia e gera relatórios, e um treinador que grava os vídeos e documenta as telas — e que aprendem com cada correção
+- Montei o **[EcoSistema](https://xandeko132.github.io/#p/ecosistema)**, uma equipe de agentes de IA com funções próprias: um supervisor que conduz a entrega (branch → host → commit → teste), um analista de segurança que revisa toda mudança, um economizador de tokens, um secretário que fecha o dia e gera relatórios, e um treinador que grava os vídeos e documenta as telas — e que aprendem com cada correção
 - Organizo tudo num **segundo cérebro no Obsidian**, atualizado sozinho com os PRs, o diário e as ideias de automação do time
 - O meu diferencial é juntar as duas pontas: conheço o processo de compras por dentro e sei levar esse conhecimento para o sistema
 
