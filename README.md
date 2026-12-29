@@ -1,5 +1,3 @@
-<a href="https://xandeko132.github.io"><img src="./capa.svg" width="100%" alt="Alexandre Fernandes: Processos de Compras + desenvolvimento com IA. Clique para abrir o portfólio"></a>
-
 ## Olá, eu sou o Alexandre 👋
 
 **Coordenador de Processos de Compras** no [Grupo Elevato](https://github.com/grupo-elevato) — e também desenvolvo as telas do portal interno voltadas para Compras.
@@ -77,3 +75,7 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 - **BI de Compras:** estoque mínimo, estoque por loja e O.C por marca x comprador, com os números batendo com o ERP
 
 > Os projetos da empresa ficam em repositórios privados.
+
+### 🗂️ Portfólio
+
+<a href="https://xandeko132.github.io"><img src="./capa.svg" width="420" alt="Portfólio de Alexandre Fernandes. Clique para abrir"></a>
