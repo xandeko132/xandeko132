@@ -8,9 +8,9 @@ Trabalho na ponte entre o processo e a tecnologia: conheço a rotina de quem com
 
 <!-- numeros:inicio -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Pull%20Requests%20em%20produ%C3%A7%C3%A3o-126-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Pull Requests em produção: 126">
-  <img src="https://img.shields.io/badge/Linhas%20de%20c%C3%B3digo-%2B121%20mil-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Linhas de código: +121 mil">
-  <img src="https://img.shields.io/badge/Commits-401-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Commits: 401">
+  <img src="https://img.shields.io/badge/Pull%20Requests%20em%20produ%C3%A7%C3%A3o-195-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Pull Requests em produção: 195">
+  <img src="https://img.shields.io/badge/Linhas%20de%20c%C3%B3digo-%2B180%20mil-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Linhas de código: +180 mil">
+  <img src="https://img.shields.io/badge/Commits-609-8957e5?style=for-the-badge&logo=git&logoColor=white" alt="Commits: 609">
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/%C3%A1rea-Compras-30363d?style=flat-square" alt="área: Compras">
